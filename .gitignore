@@ -1,0 +1,27 @@
+# Secrets and local config
+.env
+.env.*
+infra/backend.hcl
+*.tfvars
+
+# Terraform state and plans (contain resource details)
+infra/.terraform/
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+infra/tfplan
+infra/.terraform.lock.hcl.bak
+
+# Python
+agent/.venv/
+agent/build/
+agent/dist/
+__pycache__/
+.pytest_cache/
+
+# Web
+web/node_modules/
+web/.next/
+web/out/
+
+# OS and editor
+.DS_Store
